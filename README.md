@@ -13,26 +13,22 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="https://api.iconify.design/lucide/code-2.svg?color=%23E8A23A" width="24" alt=""/>
-      <h4>Software y herramientas</h4>
-      <sub>Aplicaciones, scripts y utilidades para resolver problemas reales, de principio a fin.</sub>
+      <h3><img src="https://api.iconify.design/lucide/code-2.svg?color=%23E8A23A" width="20" alt=""/> Software y herramientas</h3>
+      <p>Aplicaciones, scripts y utilidades para resolver problemas reales, de principio a fin.</p>
     </td>
     <td width="50%" valign="top">
-      <img src="https://api.iconify.design/lucide/bot.svg?color=%23E8A23A" width="24" alt=""/>
-      <h4>Bots y plugins</h4>
-      <sub>Bots de Discord con Discord.js y plugins de Minecraft para Paper y Velocity.</sub>
+      <h3><img src="https://api.iconify.design/lucide/bot.svg?color=%23E8A23A" width="20" alt=""/> Bots y plugins</h3>
+      <p>Bots de Discord con Discord.js y plugins de Minecraft para Paper y Velocity.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="https://api.iconify.design/lucide/server.svg?color=%23E8A23A" width="24" alt=""/>
-      <h4>Infraestructura</h4>
-      <sub>Servidores Linux, Docker, Nginx, backups y seguridad. Lo que corre detrás de mis proyectos.</sub>
+      <h3><img src="https://api.iconify.design/lucide/server.svg?color=%23E8A23A" width="20" alt=""/> Infraestructura</h3>
+      <p>Servidores Linux, Docker, Nginx, backups y seguridad. Lo que corre detrás de mis proyectos.</p>
     </td>
     <td width="50%" valign="top">
-      <img src="https://api.iconify.design/lucide/wrench.svg?color=%23E8A23A" width="24" alt=""/>
-      <h4>Fuera del código</h4>
-      <sub>Hardware, autos y mecánica. Si se puede desarmar, me interesa.</sub>
+      <h3><img src="https://api.iconify.design/lucide/wrench.svg?color=%23E8A23A" width="20" alt=""/> Fuera del código</h3>
+      <p>Hardware, autos y mecánica. Si se puede desarmar, me interesa.</p>
     </td>
   </tr>
 </table>
