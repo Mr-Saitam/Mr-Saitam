@@ -14,7 +14,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3><img src="https://api.iconify.design/lucide/code-2.svg?color=%23E8A23A" width="20" alt=""/> Software y herramientas</h3>
-      <p>Aplicaciones, scripts y utilidades para resolver problemas reales, de principio a fin.</p>
+      <p>Aplicaciones, scripts y utilidades para resolver problemas reales, de principio a fin</p>
     </td>
     <td width="50%" valign="top">
       <h3><img src="https://api.iconify.design/lucide/bot.svg?color=%23E8A23A" width="20" alt=""/> Bots y plugins</h3>
